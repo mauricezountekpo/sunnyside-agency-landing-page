@@ -1,0 +1,586 @@
+@font-face {
+  font-family: "Barlow";
+  src: url("../fonts/barlow-600.woff2") format("woff2");
+  font-weight: 600;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Fraunces";
+  src: url("../fonts/fraunces-variable.woff2") format("woff2");
+  font-weight: 700 900;
+  font-display: swap;
+}
+
+:root {
+  --color-red-400: hsl(7, 99%, 70%);
+  --color-yellow-500: hsl(51, 100%, 49%);
+  --color-green-800: hsl(167, 40%, 24%);
+  --color-blue-800: hsl(198, 62%, 26%);
+  --color-green-500: hsl(167, 34%, 41%);
+  --color-grey-950: hsl(212, 27%, 19%);
+  --color-grey-600: hsl(213, 9%, 39%);
+  --color-grey-550: hsl(232, 10%, 55%);
+  --color-grey-400: hsl(210, 4%, 67%);
+  --color-white: hsl(0, 0%, 100%);
+  --color-sky: hsl(200, 100%, 62%);
+  --color-cream: hsl(17, 100%, 99%);
+  --color-mint: hsl(167, 44%, 70%);
+  --color-white-soft: hsla(0, 0%, 100%, 0.25);
+  --space-page: 1.5rem;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+ul {
+  list-style: none;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.page {
+  position: relative;
+  background-color: var(--color-cream);
+  color: var(--color-grey-550);
+  font-family: "Barlow", sans-serif;
+  font-size: 1.125rem;
+  font-weight: 600;
+  line-height: 1.6;
+}
+
+.top-bar {
+  position: absolute;
+  top: 0;
+  right: 0;
+  left: 0;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 2rem var(--space-page);
+}
+
+.top-bar__logo {
+  width: 7.75rem;
+  height: auto;
+}
+
+.top-bar__burger {
+  background: none;
+  border: none;
+  cursor: pointer;
+  transition: opacity 150ms ease;
+}
+
+.top-bar__burger:hover {
+  opacity: 0.7;
+}
+
+.top-bar__burger--open {
+  opacity: 0.5;
+}
+
+.top-bar__burger-icon {
+  width: 1.5rem;
+  height: auto;
+}
+
+.menu-panel {
+  display: none;
+  position: absolute;
+  top: 6.625rem;
+  right: var(--space-page);
+  left: var(--space-page);
+  padding: 2.25rem 2.5rem 2.5rem;
+  background-color: var(--color-cream);
+}
+
+.menu-panel--open {
+  display: block;
+}
+
+.menu-panel::before {
+  content: "";
+  position: absolute;
+  top: -1.5rem;
+  right: 0;
+  border-bottom: 1.5rem solid var(--color-cream);
+  border-left: 1.5rem solid transparent;
+}
+
+.menu-panel__list {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.625rem;
+}
+
+.menu-panel__link {
+  color: var(--color-grey-550);
+  font-size: 1.25rem;
+  transition: opacity 150ms ease;
+}
+
+.menu-panel__link:hover {
+  opacity: 0.6;
+}
+
+.menu-panel__contact {
+  display: block;
+  padding: 1.125rem 2rem;
+  border-radius: 2rem;
+  background-color: var(--color-yellow-500);
+  color: var(--color-grey-950);
+  font-family: "Fraunces", serif;
+  font-size: 0.875rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  line-height: 1.25rem;
+  text-transform: uppercase;
+  transition: background-color 150ms ease, color 150ms ease;
+}
+
+.menu-panel__contact:hover {
+  background-color: var(--color-white-soft);
+  color: var(--color-white);
+}
+
+.hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 33.625rem;
+  padding: 9.25rem var(--space-page) 0;
+  background-image: url("../images/mobile/image-header.jpg");
+  background-position: center bottom;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-color: var(--color-sky);
+}
+
+.hero__title {
+  color: var(--color-white);
+  font-family: "Fraunces", serif;
+  font-size: 2.5rem;
+  font-weight: 900;
+  letter-spacing: 0.19em;
+  line-height: 1.15;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.hero__arrow {
+  margin-top: 3.25rem;
+}
+
+.story {
+  display: flex;
+  flex-direction: column;
+}
+
+.story__image {
+  width: 100%;
+  height: auto;
+}
+
+.story__text {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 4rem var(--space-page);
+  text-align: center;
+}
+
+.story__title {
+  max-width: 17rem;
+  color: var(--color-grey-950);
+  font-family: "Fraunces", serif;
+  font-size: 2rem;
+  font-weight: 900;
+  line-height: 1.25;
+}
+
+.story__description {
+  max-width: 19.5rem;
+  margin-top: 1.5rem;
+  font-size: 1.1rem;
+  line-height: 1.7;
+}
+
+.story__link {
+  position: relative;
+  z-index: 0;
+  margin-top: 2rem;
+  padding: 0 0.5rem;
+  color: var(--color-grey-950);
+  font-family: "Fraunces", serif;
+  font-size: 0.875rem;
+  font-weight: 900;
+  letter-spacing: 0.1em;
+  line-height: 1.5;
+  text-transform: uppercase;
+}
+
+.story__link::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  z-index: -1;
+  height: 0.5rem;
+  border-radius: 0.25rem;
+  opacity: 0.25;
+  transition: opacity 150ms ease;
+}
+
+.story__link:hover::after {
+  opacity: 1;
+}
+
+.story__link--yellow::after {
+  background-color: var(--color-yellow-500);
+}
+
+.story__link--red::after {
+  background-color: var(--color-red-400);
+}
+
+.services {
+  display: flex;
+  flex-direction: column;
+}
+
+.service-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  min-height: 37.5rem;
+  padding: 0 1rem 3.5rem;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  text-align: center;
+}
+
+.service-card--design {
+  background-image: url("../images/mobile/image-graphic-design.jpg");
+  background-color: var(--color-mint);
+  color: var(--color-green-800);
+}
+
+.service-card--photography {
+  background-image: url("../images/mobile/image-photography.jpg");
+  background-color: var(--color-sky);
+  color: var(--color-blue-800);
+}
+
+.service-card__title {
+  font-family: "Fraunces", serif;
+  font-size: 1.75rem;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.service-card__description {
+  max-width: 21rem;
+  margin-top: 1.75rem;
+  font-size: 1rem;
+  line-height: 1.7;
+}
+
+.testimonials {
+  padding: 4rem var(--space-page) 5.5rem;
+}
+
+.testimonials__title {
+  color: var(--color-grey-400);
+  font-family: "Fraunces", serif;
+  font-size: 1rem;
+  font-weight: 900;
+  letter-spacing: 0.3em;
+  line-height: 1.5;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.testimonials__list {
+  display: flex;
+  flex-direction: column;
+  gap: 4rem;
+  margin-top: 4rem;
+}
+
+.testimonial {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 21.5rem;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.testimonial__avatar {
+  width: 4.5rem;
+  height: 4.5rem;
+  border-radius: 50%;
+}
+
+.testimonial__quote {
+  margin-top: 2rem;
+  color: var(--color-grey-600);
+  line-height: 1.78;
+}
+
+.testimonial__name {
+  margin-top: 2rem;
+  color: var(--color-grey-950);
+  font-family: "Fraunces", serif;
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.testimonial__role {
+  color: var(--color-grey-400);
+  margin-top: 0.5rem;
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
+
+.gallery__list {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+.gallery__image {
+  width: 100%;
+  height: auto;
+}
+
+.site-footer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 3.9rem var(--space-page) 5rem;
+  background-color: var(--color-mint);
+}
+
+.site-footer__logo {
+  width: 10.625rem;
+  height: auto;
+}
+
+.site-footer__menu {
+  display: flex;
+  justify-content: center;
+  gap: 3.5rem;
+  margin-top: 2.5rem;
+}
+
+.site-footer__link {
+  color: var(--color-green-500);
+  transition: color 150ms ease;
+}
+
+.site-footer__link:hover {
+  color: var(--color-white);
+}
+
+.site-footer__social {
+  display: flex;
+  gap: 1.75rem;
+  margin-top: 5.25rem;
+}
+
+.site-footer__social-icon {
+  transition: filter 150ms ease;
+}
+
+.site-footer__social-icon:hover {
+  filter: brightness(0) invert(1);
+}
+
+@media (min-width: 640px) {
+  .hero {
+    background-image: url("../images/desktop/image-header.jpg");
+  }
+}
+
+@media (min-width: 1024px) {
+  :root {
+    --space-page: 2.5rem;
+  }
+
+  .top-bar {
+    padding: 2.125rem 3rem 2.125rem var(--space-page);
+  }
+
+  .top-bar__logo {
+    width: 10.625rem;
+  }
+
+  .top-bar__burger {
+    display: none;
+  }
+
+  .menu-panel {
+    position: static;
+    display: block;
+    padding: 0;
+    background: none;
+  }
+
+  .menu-panel::before {
+    display: none;
+  }
+
+  .menu-panel__list {
+    flex-direction: row;
+    gap: 3rem;
+  }
+
+  .menu-panel__link {
+    color: var(--color-white);
+    font-size: 1.125rem;
+  }
+
+  .menu-panel__contact {
+    background-color: var(--color-white);
+  }
+
+  .hero {
+    height: 50rem;
+    padding-top: 12.375rem;
+  }
+
+  .hero__title {
+    font-size: 3.5rem;
+  }
+
+  .hero__arrow {
+    margin-top: 5.9rem;
+  }
+
+  .story {
+    flex-direction: row-reverse;
+  }
+
+  .story--reverse {
+    flex-direction: row;
+  }
+
+  .story__picture {
+    width: 50%;
+  }
+
+  .story__image {
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .story__text {
+    width: 50%;
+    align-items: flex-start;
+    justify-content: center;
+    padding-top: 3rem;
+    padding-bottom: 3rem;
+    text-align: left;
+  }
+
+  .story__text--left {
+    padding-right: 8vw;
+    padding-left: 11.5vw;
+  }
+
+  .story__text--right {
+    padding-right: 11.5vw;
+    padding-left: 7.6vw;
+  }
+
+  .story__title {
+    max-width: 24rem;
+    font-size: 2.5rem;
+    line-height: 1.2;
+  }
+
+  .story__description {
+    max-width: 27.5rem;
+    margin-top: 2rem;
+  }
+
+  .story__link {
+    margin-top: 2.5rem;
+  }
+
+  .services {
+    flex-direction: row;
+  }
+
+  .service-card {
+    flex: 1;
+  }
+
+  .service-card--design {
+    background-image: url("../images/desktop/image-graphic-design.jpg");
+  }
+
+  .service-card--photography {
+    background-image: url("../images/desktop/image-photography.jpg");
+  }
+
+  .testimonials {
+    padding: 10rem var(--space-page);
+  }
+
+  .testimonials__list {
+    flex-direction: row;
+    gap: 0;
+    max-width: 71.25rem;
+    margin: 5.1rem auto 0;
+  }
+
+  .testimonial {
+    flex: 1;
+    max-width: none;
+    padding: 0 1rem;
+  }
+
+  .testimonial__quote {
+    margin-top: 3.5rem;
+  }
+
+  .testimonial__name {
+    margin-top: 4.4rem;
+  }
+
+  .gallery__list {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .site-footer {
+    padding-top: 4.5rem;
+    padding-bottom: 4.5rem;
+  }
+
+  .site-footer__menu {
+    margin-top: 2.7rem;
+  }
+
+  .site-footer__social {
+    margin-top: 5.4rem;
+  }
+}

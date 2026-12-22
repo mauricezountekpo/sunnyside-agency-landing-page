@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sunnyside agency landing page</title>
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/images/favicon-32x32.png"
+    />
+    <link rel="stylesheet" href="./assets/style/style.css" />
+  </head>
+  <body class="page">
+    <header class="top-bar">
+      <a href="#">
+        <img
+          class="top-bar__logo"
+          src="./assets/images/logo.svg"
+          alt=""
+        />
+      </a>
+      <button type="button" class="top-bar__burger">
+        <img
+          class="top-bar__burger-icon"
+          src="./assets/images/icon-hamburger.svg"
+          alt=""
+        />
+      </button>
+      <nav class="menu-panel">
+        <ul class="menu-panel__list">
+          <li><a class="menu-panel__link" href="#">About</a></li>
+          <li><a class="menu-panel__link" href="#">Services</a></li>
+          <li><a class="menu-panel__link" href="#">Projects</a></li>
+          <li><a class="menu-panel__contact" href="#">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <section class="hero">
+        <h1 class="hero__title">We are creatives</h1>
+        <img
+          class="hero__arrow"
+          src="./assets/images/icon-arrow-down.svg"
+          alt=""
+        />
+      </section>
+      <section class="story">
+        <picture class="story__picture">
+          <source
+            media="(min-width: 1024px)"
+            srcset="./assets/images/desktop/image-transform.jpg"
+          />
+          <img
+            class="story__image"
+            src="./assets/images/mobile/image-transform.jpg"
+            alt=""
+          />
+        </picture>
+        <div class="story__text story__text--left">
+          <h2 class="story__title">Transform your brand</h2>
+          <p class="story__description">
+            We are a full-service creative agency specializing in helping brands
+            grow fast. Engage your clients through compelling visuals that do
+            most of the marketing for you.
+          </p>
+          <a class="story__link story__link--yellow" href="#">Learn more</a>
+        </div>
+      </section>
+      <section class="story story--reverse">
+        <picture class="story__picture">
+          <source
+            media="(min-width: 1024px)"
+            srcset="./assets/images/desktop/image-stand-out.jpg"
+          />
+          <img
+            class="story__image"
+            src="./assets/images/mobile/image-stand-out.jpg"
+            alt=""
+          />
+        </picture>
+        <div class="story__text story__text--right">
+          <h2 class="story__title">Stand out to the right audience</h2>
+          <p class="story__description">
+            Using a collaborative formula of designers, researchers,
+            photographers, videographers, and copywriters, we’ll build and
+            extend your brand in digital places.
+          </p>
+          <a class="story__link story__link--red" href="#">Learn more</a>
+        </div>
+      </section>
+      <section class="services">
+        <article class="service-card service-card--design">
+          <h2 class="service-card__title">Graphic Design</h2>
+          <p class="service-card__description">
+            Great design makes you memorable. We deliver artwork that
+            underscores your brand message and captures potential clients’
+            attention.
+          </p>
+        </article>
+        <article class="service-card service-card--photography">
+          <h2 class="service-card__title">Photography</h2>
+          <p class="service-card__description">
+            Increase your credibility by getting the most stunning, high-quality
+            photos that improve your business image.
+          </p>
+        </article>
+      </section>
+      <section class="testimonials">
+        <h2 class="testimonials__title">Client testimonials</h2>
+        <ul class="testimonials__list">
+          <li class="testimonial">
+            <img
+              class="testimonial__avatar"
+              src="./assets/images/image-emily.jpg"
+              alt=""
+            />
+            <p class="testimonial__quote">
+              We put our trust in Sunnyside and they delivered, making sure
+              our needs were met and deadlines were always hit.
+            </p>
+            <p class="testimonial__name">Emily R.</p>
+            <p class="testimonial__role">Marketing Director</p>
+          </li>
+          <li class="testimonial">
+            <img
+              class="testimonial__avatar"
+              src="./assets/images/image-thomas.jpg"
+              alt=""
+            />
+            <p class="testimonial__quote">
+              Sunnyside’s enthusiasm coupled with their keen interest in our
+              brand’s success made it a satisfying and enjoyable experience.
+            </p>
+            <p class="testimonial__name">Thomas S.</p>
+            <p class="testimonial__role">Chief Operating Officer</p>
+          </li>
+          <li class="testimonial">
+            <img
+              class="testimonial__avatar"
+              src="./assets/images/image-jennie.jpg"
+              alt=""
+            />
+            <p class="testimonial__quote">
+              Incredible end result! Our sales increased over 400% when we
+              worked with Sunnyside. Highly recommended!
+            </p>
+            <p class="testimonial__name">Jennie F.</p>
+            <p class="testimonial__role">Business Owner</p>
+          </li>
+        </ul>
+      </section>
+      <section>
+        <ul class="gallery__list">
+          <li>
+            <picture>
+              <source
+                media="(min-width: 1024px)"
+                srcset="./assets/images/desktop/image-gallery-milkbottles.jpg"
+              />
+              <img
+                class="gallery__image"
+                src="./assets/images/mobile/image-gallery-milkbottles.jpg"
+                alt=""
+              />
+            </picture>
+          </li>
+          <li>
+            <picture>
+              <source
+                media="(min-width: 1024px)"
+                srcset="./assets/images/desktop/image-gallery-orange.jpg"
+              />
+              <img
+                class="gallery__image"
+                src="./assets/images/mobile/image-gallery-orange.jpg"
+                alt=""
+              />
+            </picture>
+          </li>
+          <li>
+            <picture>
+              <source
+                media="(min-width: 1024px)"
+                srcset="./assets/images/desktop/image-gallery-cone.jpg"
+              />
+              <img
+                class="gallery__image"
+                src="./assets/images/mobile/image-gallery-cone.jpg"
+                alt=""
+              />
+            </picture>
+          </li>
+          <li>
+            <picture>
+              <source
+                media="(min-width: 1024px)"
+                srcset="./assets/images/desktop/image-gallery-sugar-cubes.jpg"
+              />
+              <img
+                class="gallery__image"
+                src="./assets/images/mobile/image-gallery-sugar-cubes.jpg"
+                alt=""
+              />
+            </picture>
+          </li>
+        </ul>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <a href="#">
+        <img
+          class="site-footer__logo"
+          src="./assets/images/logo-footer.svg"
+          alt=""
+        />
+      </a>
+      <nav>
+        <ul class="site-footer__menu">
+          <li><a class="site-footer__link" href="#">About</a></li>
+          <li><a class="site-footer__link" href="#">Services</a></li>
+          <li><a class="site-footer__link" href="#">Projects</a></li>
+        </ul>
+      </nav>
+      <ul class="site-footer__social">
+        <li>
+          <a href="#">
+            <img
+              class="site-footer__social-icon"
+              src="./assets/images/icon-facebook.svg"
+              alt=""
+            />
+          </a>
+        </li>
+        <li>
+          <a href="#">
+            <img
+              class="site-footer__social-icon"
+              src="./assets/images/icon-instagram.svg"
+              alt=""
+            />
+          </a>
+        </li>
+        <li>
+          <a href="#">
+            <img
+              class="site-footer__social-icon"
+              src="./assets/images/icon-twitter.svg"
+              alt=""
+            />
+          </a>
+        </li>
+        <li>
+          <a href="#">
+            <img
+              class="site-footer__social-icon"
+              src="./assets/images/icon-pinterest.svg"
+              alt=""
+            />
+          </a>
+        </li>
+      </ul>
+    </footer>
+    <script src="./assets/script/script.js"></script>
+  </body>
+</html>
